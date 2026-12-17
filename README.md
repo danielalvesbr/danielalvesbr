@@ -16,7 +16,7 @@ Vim da eletrônica (técnico pelo CEFET-MG) e isso mudou a forma como programo: 
 | Projeto | O que é | Tecnologias |
 | --- | --- | --- |
 | [HexamsOrg](https://github.com/danielalvesbr/hexams-exam-scheduling) | Sistema web de agendamento de exames ocupacionais, feito em equipe de 4 pessoas. Minha parte: backend em Java com Spark, integração com PostgreSQL e ambiente local com Docker. | Java, Spark, PostgreSQL, Docker |
-| [MixGo](https://github.com/danielalvesbr/mixGo) | Protótipo de aplicativo de DJ virtual (projeto em grupo da disciplina TI4), com 9 telas e dados simulados. Em andamento. | Flutter, Dart |
+| [MixGo](https://github.com/danielalvesbr/mixGo) | O **MixGo** é uma aplicação multiplataforma desenvolvida em Flutter para explorar a experiência de mixagem DJ em um só lugar. Reúne duas versões de controladora, biblioteca musical local, reprodução em dois decks, integração MIDI e um assistente de IA. | Flutter, Dart, SQLite, Gemini API |
 | [AEDS2](https://github.com/danielalvesbr/AEDS2) | Trabalhos práticos de Algoritmos e Estruturas de Dados II: listas, pilhas, filas, árvore binária, AVL, trie, tabela hash e seis algoritmos de ordenação, sobre um CSV de restaurantes. | Java, C |
 
 ## Pesquisa
